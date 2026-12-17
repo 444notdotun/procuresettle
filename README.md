@@ -2,6 +2,7 @@
 
 ![CI](https://github.com/starboytiimz/procuresettle/actions/workflows/ci.yml/badge.svg)
 ![License](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)
+![Rust Edition](https://img.shields.io/badge/Rust%20Edition-2021-orange.svg)
 
 Accepted-quantity procurement settlement on Stellar.
 
@@ -119,6 +120,8 @@ For step-by-step Stellar CLI commands that create and fund a PO, see
 [docs/CLI-WALKTHROUGH.md](docs/CLI-WALKTHROUGH.md).
 
 ## Offline payout verification
+
+See [checked settlement arithmetic](docs/MATH-SAFETY.md) for integer bounds and overflow handling.
 
 `scripts/calc-receipt-value.py` rechecks a receipt payout from local JSON files
 without a network connection or a running ledger:
